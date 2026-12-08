@@ -57,6 +57,19 @@ The presentation contains 28 slides and approximately 45 minutes of AI narration
 12. Testing and deployment
 13. Conclusion and references
 
+## Contents and Timestamps
+
+- 00:00 - Introduction
+- 02:03 - Introducation and Objectives
+- 02:45 - Why do LLM maters?
+- 04:18 - AI, ML, Deep learning and NLP
+- 05:46 - why large language model
+- 26:00 - Python Study Chatbot
+- 33:00 - Real-World Applications
+- 36:00 - Security and Limitations
+- 40:00 - Testing and Deployment
+- 43:00 - Conclusion and References
+
 ## Technologies
 
 - Python

@@ -23,15 +23,18 @@ It covers the theoretical foundations of language models, application architectu
 
 The presentation also discusses security, limitations, testing and responsible AI usage.
 
+
 ## Presentation Links
 
-- [GitHub Repository](https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python)
-- [YouTube Recording](https://www.youtube.com/watch?v=Mhzcah6QbS4)
-- [PowerPoint Presentation](presentation.pptx)
-- [Python Source Code](chatbot.py)
-- [Requirements](requirements.txt)
+### GitHub Repository
+[https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python](https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python)
+### YouTube Recording
+[https://www.youtube.com/watch?v=Mhzcah6QbS4](https://www.youtube.com/watch?v=Mhzcah6QbS4)
+### PowerPoint Presentation
+[https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python/blob/main/presentation.pptx](https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python/blob/main/presentation.pptx)
 
-The presentation contains 28 slides and approximately 45 minutes of AI narration. The editable PowerPoint includes full speaker notes.
+The presentation contains 28 slides and approximately 45 minutes of AI narration.
+
 
 ## Learning Objectives
 

@@ -61,36 +61,38 @@ The presentation contains 28 slides and approximately 45 minutes of AI narration
 
 ## Contents and Timestamps
 
-**Timestamps / Video Chapters**
+## Video Timestamps
 
-00:00 Building LLM-Powered Applications in Python
-01:11 Introduction and Objectives
-02:32 Why Do LLM Applications Matter?
-04:01 AI, ML, Deep Learning and NLP
-05:49 What Is a Large Language Model?
-07:20 What Can LLMs Do?
-08:59 How Does an LLM Process Text?
-10:29 Transformers and Attention
-12:03 Training Versus Inference
-13:38 Model Versus Application
-15:08 LLM Application Architecture
-16:56 Why Python?
-18:37 What Is an API?
-20:10 How Python Talks to an LLM
-21:52 Prompt Engineering
-23:20 Our Project: A Study Chatbot
-24:54 Chatbot Workflow
-26:30 Python Chatbot Code
-29:28 Our Python Chatbot in Action
-31:07 Improving the Chatbot
-32:48 Real-World Applications
-34:28 Retrieval-Augmented Generation (RAG)
-36:17 Limitations and Challenges
-38:01 Security Risks and Mitigations
-40:05 Testing, Evaluation and Deployment
-41:48 Conclusion and Questions
-43:07 References
-44:42 Thank You!
+| Timestamp | Topic |
+|---|---|
+| 00:00 | Building LLM-Powered Applications in Python |
+| 01:11 | Introduction and Objectives |
+| 02:32 | Why Do LLM Applications Matter? |
+| 04:01 | AI, ML, Deep Learning and NLP |
+| 05:49 | What Is a Large Language Model? |
+| 07:20 | What Can LLMs Do? |
+| 08:59 | How Does an LLM Process Text? |
+| 10:29 | Transformers and Attention |
+| 12:03 | Training Versus Inference |
+| 13:38 | Model Versus Application |
+| 15:08 | LLM Application Architecture |
+| 16:56 | Why Python? |
+| 18:37 | What Is an API? |
+| 20:10 | How Python Talks to an LLM |
+| 21:52 | Prompt Engineering |
+| 23:20 | Our Project: A Study Chatbot |
+| 24:54 | Chatbot Workflow |
+| 26:30 | Python Chatbot Code |
+| 29:28 | Our Python Chatbot in Action |
+| 31:07 | Improving the Chatbot |
+| 32:48 | Real-World Applications |
+| 34:28 | Retrieval-Augmented Generation (RAG) |
+| 36:17 | Limitations and Challenges |
+| 38:01 | Security Risks and Mitigations |
+| 40:05 | Testing, Evaluation and Deployment |
+| 41:48 | Conclusion and Questions |
+| 43:07 | References |
+| 44:42 | Thank You |
 
 ## Technologies
 

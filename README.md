@@ -28,8 +28,10 @@ The presentation also discusses security, limitations, testing and responsible A
 - [GitHub Repository](https://github.com/vistula-team-project-73618/LLM-Powered-Applications-in-Python)
 - [YouTube Recording](https://www.youtube.com/watch?v=Mhzcah6QbS4)
 - [PowerPoint Presentation](presentation.pptx)
+- [Python Source Code](chatbot.py)
+- [Requirements](requirements.txt)
 
-The presentation contains 28 slides and approximately 45 minutes of AI narration.
+The presentation contains 28 slides and approximately 45 minutes of AI narration. The editable PowerPoint includes full speaker notes.
 
 ## Learning Objectives
 
@@ -60,15 +62,15 @@ The presentation contains 28 slides and approximately 45 minutes of AI narration
 ## Contents and Timestamps
 
 - 00:00 - Introduction
-- 02:03 - Introducation and Objectives
-- 02:45 - Why do LLM maters?
-- 04:18 - AI, ML, Deep learning and NLP
-- 05:46 - why large language model
-- 26:00 - Python Study Chatbot
-- 33:00 - Real-World Applications
-- 36:00 - Security and Limitations
-- 40:00 - Testing and Deployment
-- 43:00 - Conclusion and References
+- 02:03 - Introduction and Objectives
+- 02:45 - Why Do LLM Applications Matter?
+- 04:18 - AI, ML, Deep Learning and NLP
+- 05:46 - What Is a Large Language Model?
+- 26:00 - Python Study Chatbot (approximate)
+- 33:00 - Real-World Applications (approximate)
+- 36:00 - Security and Limitations (approximate)
+- 40:00 - Testing and Deployment (approximate)
+- 43:00 - Conclusion and References (approximate)
 
 ## Technologies
 
@@ -78,6 +80,15 @@ The presentation contains 28 slides and approximately 45 minutes of AI narration
 - JSON
 - REST APIs
 - Git and GitHub
+
+## Repository Structure
+
+    LLM-Powered-Applications-in-Python/
+    ├── README.md
+    ├── presentation.pptx
+    ├── chatbot.py
+    ├── requirements.txt
+    └── .gitignore
 
 ## Python Chatbot Example
 
@@ -136,6 +147,8 @@ export OPENAI_API_KEY="your-api-key"
 export OPENAI_MODEL="gpt-4.1-mini"
 ```
 
+The configured model must be available to the API account.
+
 Run the chatbot:
 
 ```bash
@@ -146,27 +159,37 @@ Type a question to start a conversation. Type `quit` to exit.
 
 ## Example Interaction
 
-User: What is an API in simple words?
+**User:** What is an API in simple words?
 
-Assistant: An API is a set of rules that allows different software applications to communicate with each other.
+**Assistant:** An API is a set of rules that allows different software applications to communicate with each other.
 
 This is an illustrative example. Actual responses may vary.
 
 ## Testing
 
-Suggested verification scenarios:
+The chatbot logic was tested using simulated API responses on a locally recreated version of the source code.
 
-| Test | Expected Result |
+| Test | Result |
 |---|---|
-| Normal question | Generates an explanation |
-| Empty input | Displays a validation message |
-| Very long input | Rejects the input |
-| Invalid API key | Displays an error message |
-| Network failure | Handles the API error |
-| Follow-up question | Uses recent conversation history |
-| quit command | Exits the application |
+| Empty input validation | Passed |
+| Long input validation | Passed |
+| Simulated response handling | Passed |
+| Conversation history | Passed |
+| Conversation history limit | Passed |
+| API error handling | Passed |
+| Quit command | Passed |
+| Missing API key detection | Passed |
 
-These are proposed test cases, not recorded live test results.
+All eight simulated functional tests were reported as passed.
+
+### Testing Limitations
+
+- Testing was performed using simulated API responses.
+- The exact GitHub source file was not independently tested.
+- Live OpenAI API execution has not been verified.
+- A valid API key and API access are required for live testing.
+
+The chatbot is provided as a supplementary educational example for the Basic Track presentation.
 
 ## Security and Limitations
 
@@ -193,5 +216,6 @@ Large Language Models provide powerful language-processing capabilities. Python 
 
 Reliable LLM applications require good software design, secure configuration, input validation, testing and responsible use of AI.
 
-This project was prepared for educational purposes at Vistula University.
+---
 
+This project was prepared for educational purposes at Vistula University.
